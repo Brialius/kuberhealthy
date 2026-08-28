@@ -1,3 +1,16 @@
-pkg/go.sum
-cmd/kuberhealthy/go.sum
-go.sum
+.vscode
+.history/
+.idea
+.DS_Store
+.old
+cmd/http-content-check/http-content-check
+vendor/
+
+# AI / Agent — runtime data (never version-controlled)
+.claude/
+.cursor/
+.mcp.json
+.waza.yaml
+AGENTS.md
+CLAUDE.md
+.code-review-graphignore
